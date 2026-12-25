@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Home Money Manager</string>
+    <string name="cd_app_logo">Home Money Manager logo</string>
+    <string name="cd_add_entry">Add expense or income</string>
+    <string name="cd_notifications">Smart alerts and reminders</string>
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_empty_illustration">Household finance illustration</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_profile">Profile</string>
+    <string name="notification_channel_id">home_money_alerts</string>
+    <string name="notification_channel_name">Household Money Alerts</string>
+    <string name="notification_channel_desc">Budget warnings, bill reminders, and daily summaries</string>
+</resources>

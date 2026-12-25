@@ -1,0 +1,6 @@
+{
+  "name": "Home Money Manager",
+  "description": "Manage family household income, expenses, monthly budgets, bills, savings goals, and financial reports offline with Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
